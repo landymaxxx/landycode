@@ -1,0 +1,9 @@
+{
+  "id": "Landy",
+  "name": "Landy",
+  "author": ["Landy"],
+  "description": "This is my really cool balatro mod. It has XChips and Reverse Tarots.",
+  "prefix": "Landy07",
+  "main_file": "main.lua",
+  "version": "1.0.0"
+}
